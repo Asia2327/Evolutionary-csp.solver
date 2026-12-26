@@ -1,0 +1,855 @@
+{
+  "config": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pop_size": 16,
+    "generations": 8,
+    "mutation_rate": 0.2,
+    "elite_count": 2,
+    "train_node_limit": 3000,
+    "test_node_limit": 20000,
+    "inference_for_learning": "MAC",
+    "value_order": "default_order"
+  },
+  "feature_names": [
+    "domain_size",
+    "degree",
+    "neighbor_domains"
+  ],
+  "variants": {
+    "GA": {
+      "algorithm": "GA",
+      "normalize": true,
+      "active": null
+    },
+    "RS": {
+      "algorithm": "RS",
+      "normalize": true,
+      "active": null
+    },
+    "GA-noNorm": {
+      "algorithm": "GA",
+      "normalize": false,
+      "active": null
+    },
+    "GA-noDomain": {
+      "algorithm": "GA",
+      "normalize": true,
+      "active": [
+        false,
+        true,
+        true
+      ]
+    },
+    "GA-noDegree": {
+      "algorithm": "GA",
+      "normalize": true,
+      "active": [
+        true,
+        false,
+        true
+      ]
+    },
+    "GA-noNbr": {
+      "algorithm": "GA",
+      "normalize": true,
+      "active": [
+        true,
+        true,
+        false
+      ]
+    }
+  },
+  "runs": [
+    {
+      "method": "GA",
+      "seed": 1,
+      "weights": [
+        1.4478344940068095,
+        -1.9047516697248306,
+        0.3884605817870497
+      ],
+      "normalize": true,
+      "train_fitness": 63.125,
+      "evaluations": 128,
+      "train_time_sec": 31.23533547499983
+    },
+    {
+      "method": "GA",
+      "seed": 2,
+      "weights": [
+        0.9851209917774914,
+        -0.07481336072957338,
+        -0.5952112683368664
+      ],
+      "normalize": true,
+      "train_fitness": 65.625,
+      "evaluations": 128,
+      "train_time_sec": 32.25489749500002
+    },
+    {
+      "method": "GA",
+      "seed": 3,
+      "weights": [
+        0.38083771260176924,
+        -0.6813054824782699,
+        0.3038598004202976
+      ],
+      "normalize": true,
+      "train_fitness": 61.25,
+      "evaluations": 128,
+      "train_time_sec": 33.90770707999991
+    },
+    {
+      "method": "GA",
+      "seed": 4,
+      "weights": [
+        1.1534130369007864,
+        -0.892060493562864,
+        0.7194808769035299
+      ],
+      "normalize": true,
+      "train_fitness": 57.5,
+      "evaluations": 128,
+      "train_time_sec": 21.814964845000304
+    },
+    {
+      "method": "GA",
+      "seed": 5,
+      "weights": [
+        1.4207257319596447,
+        -0.6326343712055813,
+        -0.3906360288797659
+      ],
+      "normalize": true,
+      "train_fitness": 67.25,
+      "evaluations": 128,
+      "train_time_sec": 31.987045758000022
+    },
+    {
+      "method": "GA",
+      "seed": 6,
+      "weights": [
+        0.8136716082039452,
+        -0.8875295326311703,
+        0.7184603515509096
+      ],
+      "normalize": true,
+      "train_fitness": 57.5,
+      "evaluations": 128,
+      "train_time_sec": 27.36746966099963
+    },
+    {
+      "method": "GA",
+      "seed": 7,
+      "weights": [
+        1.2260146345905523,
+        -1.4792864115433855,
+        0.1572090746152031
+      ],
+      "normalize": true,
+      "train_fitness": 64.25,
+      "evaluations": 128,
+      "train_time_sec": 23.583984266000243
+    },
+    {
+      "method": "GA",
+      "seed": 8,
+      "weights": [
+        0.8604423755271633,
+        -1.112464520807642,
+        0.19910012287235965
+      ],
+      "normalize": true,
+      "train_fitness": 64.25,
+      "evaluations": 128,
+      "train_time_sec": 29.86201708999988
+    },
+    {
+      "method": "GA",
+      "seed": 9,
+      "weights": [
+        1.2783361356412104,
+        -1.571898553642916,
+        1.2797095159263585
+      ],
+      "normalize": true,
+      "train_fitness": 57.5,
+      "evaluations": 128,
+      "train_time_sec": 19.86948948899999
+    },
+    {
+      "method": "GA",
+      "seed": 10,
+      "weights": [
+        1.192971765708512,
+        -1.304254122577361,
+        1.0637631883045824
+      ],
+      "normalize": true,
+      "train_fitness": 57.5,
+      "evaluations": 128,
+      "train_time_sec": 19.09243914200033
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 1,
+      "weights": [
+        0.854552180485072,
+        0.0,
+        -0.5365616497739596
+      ],
+      "normalize": true,
+      "train_fitness": 65.625,
+      "evaluations": 128,
+      "train_time_sec": 23.91598857300005
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 2,
+      "weights": [
+        1.9258955717740194,
+        0.0,
+        -1.307235870117712
+      ],
+      "normalize": true,
+      "train_fitness": 65.375,
+      "evaluations": 128,
+      "train_time_sec": 30.898287382000035
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 3,
+      "weights": [
+        1.0230853438664989,
+        0.0,
+        -0.6928486552414558
+      ],
+      "normalize": true,
+      "train_fitness": 65.375,
+      "evaluations": 128,
+      "train_time_sec": 28.599943687000177
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 4,
+      "weights": [
+        1.130885314311484,
+        0.0,
+        -0.7615026475117491
+      ],
+      "normalize": true,
+      "train_fitness": 65.375,
+      "evaluations": 128,
+      "train_time_sec": 27.071171738999965
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 5,
+      "weights": [
+        1.367311093193753,
+        0.0,
+        -0.9236932059377304
+      ],
+      "normalize": true,
+      "train_fitness": 65.375,
+      "evaluations": 128,
+      "train_time_sec": 25.49590650800019
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 6,
+      "weights": [
+        1.1356827341005815,
+        0.0,
+        -0.6946711438222422
+      ],
+      "normalize": true,
+      "train_fitness": 65.5,
+      "evaluations": 128,
+      "train_time_sec": 28.025575310000022
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 7,
+      "weights": [
+        0.3925838501214399,
+        0.0,
+        -0.24009935570998406
+      ],
+      "normalize": true,
+      "train_fitness": 65.5,
+      "evaluations": 128,
+      "train_time_sec": 32.37699366099969
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 8,
+      "weights": [
+        1.7143762567551044,
+        0.0,
+        -1.1539555185557746
+      ],
+      "normalize": true,
+      "train_fitness": 65.375,
+      "evaluations": 128,
+      "train_time_sec": 30.445789200000036
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 9,
+      "weights": [
+        1.4812850199228431,
+        0.0,
+        -0.9184888334570891
+      ],
+      "normalize": true,
+      "train_fitness": 65.625,
+      "evaluations": 128,
+      "train_time_sec": 26.51467110500016
+    },
+    {
+      "method": "GA-noDegree",
+      "seed": 10,
+      "weights": [
+        1.190446282030773,
+        0.0,
+        -0.7508653905502229
+      ],
+      "normalize": true,
+      "train_fitness": 65.625,
+      "evaluations": 128,
+      "train_time_sec": 26.762686197999756
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 1,
+      "weights": [
+        0.0,
+        -0.8850187277164772,
+        0.8859376303330735
+      ],
+      "normalize": true,
+      "train_fitness": 389.125,
+      "evaluations": 128,
+      "train_time_sec": 118.27973372799988
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 2,
+      "weights": [
+        0.0,
+        -0.4597480214821727,
+        0.5060511410732781
+      ],
+      "normalize": true,
+      "train_fitness": 674.875,
+      "evaluations": 128,
+      "train_time_sec": 120.53631833199961
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 3,
+      "weights": [
+        0.0,
+        -1.2683619057125743,
+        0.6558916444149442
+      ],
+      "normalize": true,
+      "train_fitness": 893.75,
+      "evaluations": 128,
+      "train_time_sec": 109.80185334599992
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 4,
+      "weights": [
+        0.0,
+        -1.6508866121063641,
+        1.6521954733789217
+      ],
+      "normalize": true,
+      "train_fitness": 389.125,
+      "evaluations": 128,
+      "train_time_sec": 92.68933261400025
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 5,
+      "weights": [
+        0.0,
+        -0.6362444655862305,
+        0.6868332348480816
+      ],
+      "normalize": true,
+      "train_fitness": 649.25,
+      "evaluations": 128,
+      "train_time_sec": 126.27415056699965
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 6,
+      "weights": [
+        0.0,
+        -0.979359244202301,
+        0.9929835903461901
+      ],
+      "normalize": true,
+      "train_fitness": 424.875,
+      "evaluations": 128,
+      "train_time_sec": 115.02642330199978
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 7,
+      "weights": [
+        0.0,
+        -1.4591128143424914,
+        0.715349122081862
+      ],
+      "normalize": true,
+      "train_fitness": 898.625,
+      "evaluations": 128,
+      "train_time_sec": 130.97607542900005
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 8,
+      "weights": [
+        0.0,
+        -0.7203261546881435,
+        0.7335718004161316
+      ],
+      "normalize": true,
+      "train_fitness": 424.875,
+      "evaluations": 128,
+      "train_time_sec": 118.98845189999975
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 9,
+      "weights": [
+        0.0,
+        -1.8364169380607538,
+        -0.4839215824182572
+      ],
+      "normalize": true,
+      "train_fitness": 917.125,
+      "evaluations": 128,
+      "train_time_sec": 138.01310546399964
+    },
+    {
+      "method": "GA-noDomain",
+      "seed": 10,
+      "weights": [
+        0.0,
+        -0.5147353019543525,
+        0.5217443387713078
+      ],
+      "normalize": true,
+      "train_fitness": 424.875,
+      "evaluations": 128,
+      "train_time_sec": 112.53180648499983
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 1,
+      "weights": [
+        0.9110471713636337,
+        -1.0334585037021142,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 28.13640773499992
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 2,
+      "weights": [
+        0.6789216057608836,
+        -0.7674541696434232,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 39.16401275999988
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 3,
+      "weights": [
+        0.5141551278130901,
+        -0.5731936519215932,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 29.098339768000187
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 4,
+      "weights": [
+        0.570245493645861,
+        -0.6638024925231112,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 24.38294894799992
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 5,
+      "weights": [
+        1.183729036707268,
+        -1.3458260883633055,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 29.81554142599998
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 6,
+      "weights": [
+        0.8445157558907234,
+        -0.9559222667739972,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 22.836349318999964
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 7,
+      "weights": [
+        0.5525421004322628,
+        -0.6338785036544432,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 25.683006916000068
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 8,
+      "weights": [
+        1.3544234201650813,
+        -0.6680277238816501,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 67.25,
+      "evaluations": 128,
+      "train_time_sec": 28.423212159000286
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 9,
+      "weights": [
+        1.4782953002070232,
+        -1.6649576754316802,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 17.791285848999905
+    },
+    {
+      "method": "GA-noNbr",
+      "seed": 10,
+      "weights": [
+        0.4127624438727402,
+        -0.4735760563235285,
+        0.0
+      ],
+      "normalize": true,
+      "train_fitness": 64.0,
+      "evaluations": 128,
+      "train_time_sec": 17.249496586000078
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 1,
+      "weights": [
+        1.0372570866482294,
+        -1.9915757865955572,
+        0.03603320900267107
+      ],
+      "normalize": false,
+      "train_fitness": 739.125,
+      "evaluations": 128,
+      "train_time_sec": 127.98514547500008
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 2,
+      "weights": [
+        2.0,
+        1.5711686794725823,
+        -1.7563808384215118
+      ],
+      "normalize": false,
+      "train_fitness": 809.0,
+      "evaluations": 128,
+      "train_time_sec": 146.06563088699977
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 3,
+      "weights": [
+        0.9513698095401362,
+        -0.5794210067603582,
+        0.0869124621538675
+      ],
+      "normalize": false,
+      "train_fitness": 60.875,
+      "evaluations": 128,
+      "train_time_sec": 58.10360145200002
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 4,
+      "weights": [
+        1.7517097501033692,
+        -1.0680184417363834,
+        0.15710930217674457
+      ],
+      "normalize": false,
+      "train_fitness": 60.75,
+      "evaluations": 128,
+      "train_time_sec": 46.629306815999826
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 5,
+      "weights": [
+        1.8461471603511266,
+        -0.6401190646030226,
+        0.0351631184717879
+      ],
+      "normalize": false,
+      "train_fitness": 64.75,
+      "evaluations": 128,
+      "train_time_sec": 66.4380107750003
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 6,
+      "weights": [
+        1.475575151493578,
+        -1.0779410224772745,
+        0.21277402173091967
+      ],
+      "normalize": false,
+      "train_fitness": 64.125,
+      "evaluations": 128,
+      "train_time_sec": 49.358563701000094
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 7,
+      "weights": [
+        1.1694115244097887,
+        -0.7612808485204867,
+        0.10646918498352984
+      ],
+      "normalize": false,
+      "train_fitness": 60.75,
+      "evaluations": 128,
+      "train_time_sec": 42.09551865200001
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 8,
+      "weights": [
+        1.9152334592910285,
+        -1.0706531572218623,
+        0.14551560382256382
+      ],
+      "normalize": false,
+      "train_fitness": 60.625,
+      "evaluations": 128,
+      "train_time_sec": 71.44732895099969
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 9,
+      "weights": [
+        1.8084617311368678,
+        -1.6552770242609876,
+        0.26333712620131144
+      ],
+      "normalize": false,
+      "train_fitness": 62.875,
+      "evaluations": 128,
+      "train_time_sec": 40.135727474000305
+    },
+    {
+      "method": "GA-noNorm",
+      "seed": 10,
+      "weights": [
+        2.0,
+        -0.8281126104592902,
+        0.18536873138206905
+      ],
+      "normalize": false,
+      "train_fitness": 60.625,
+      "evaluations": 128,
+      "train_time_sec": 43.92827799299994
+    },
+    {
+      "method": "RS",
+      "seed": 1,
+      "weights": [
+        1.6439511340322714,
+        -1.1481272200343033,
+        1.0364647308657609
+      ],
+      "normalize": true,
+      "train_fitness": 61.375,
+      "evaluations": 128,
+      "train_time_sec": 123.092184266
+    },
+    {
+      "method": "RS",
+      "seed": 2,
+      "weights": [
+        1.068002963113544,
+        -1.2018478132960273,
+        0.9769827700074663
+      ],
+      "normalize": true,
+      "train_fitness": 57.5,
+      "evaluations": 128,
+      "train_time_sec": 115.4726721290001
+    },
+    {
+      "method": "RS",
+      "seed": 3,
+      "weights": [
+        1.4177957389569058,
+        -1.6554879690586168,
+        0.008480027019725167
+      ],
+      "normalize": true,
+      "train_fitness": 64.25,
+      "evaluations": 128,
+      "train_time_sec": 128.02923133900026
+    },
+    {
+      "method": "RS",
+      "seed": 4,
+      "weights": [
+        1.5056943374079181,
+        -1.5364401222532047,
+        1.239489369683545
+      ],
+      "normalize": true,
+      "train_fitness": 57.5,
+      "evaluations": 128,
+      "train_time_sec": 112.67935428999999
+    },
+    {
+      "method": "RS",
+      "seed": 5,
+      "weights": [
+        1.8207195983646653,
+        -1.2139133179479673,
+        1.022945649805271
+      ],
+      "normalize": true,
+      "train_fitness": 61.375,
+      "evaluations": 128,
+      "train_time_sec": 123.19118798999989
+    },
+    {
+      "method": "RS",
+      "seed": 6,
+      "weights": [
+        1.7586854706367308,
+        -1.6652729659555736,
+        1.4323151491816009
+      ],
+      "normalize": true,
+      "train_fitness": 61.375,
+      "evaluations": 128,
+      "train_time_sec": 116.37168763699992
+    },
+    {
+      "method": "RS",
+      "seed": 7,
+      "weights": [
+        1.2260079281287846,
+        -1.4153027650245034,
+        1.3060419141015482
+      ],
+      "normalize": true,
+      "train_fitness": 61.625,
+      "evaluations": 128,
+      "train_time_sec": 113.11270002399988
+    },
+    {
+      "method": "RS",
+      "seed": 8,
+      "weights": [
+        1.8993821151743338,
+        -1.1927669652380346,
+        1.0658989596568187
+      ],
+      "normalize": true,
+      "train_fitness": 61.375,
+      "evaluations": 128,
+      "train_time_sec": 122.72803302800003
+    },
+    {
+      "method": "RS",
+      "seed": 9,
+      "weights": [
+        1.5033975614042818,
+        -1.8560041897758923,
+        0.3878368760535653
+      ],
+      "normalize": true,
+      "train_fitness": 68.375,
+      "evaluations": 128,
+      "train_time_sec": 107.721563006
+    },
+    {
+      "method": "RS",
+      "seed": 10,
+      "weights": [
+        0.8826224078011142,
+        -1.738045406474647,
+        1.3891461114152985
+      ],
+      "normalize": true,
+      "train_fitness": 61.125,
+      "evaluations": 128,
+      "train_time_sec": 117.38869704699982
+    }
+  ]
+}

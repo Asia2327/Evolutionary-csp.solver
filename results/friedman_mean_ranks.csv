@@ -1,0 +1,8 @@
+method,mean_rank
+BT+MAC+RS,2.2
+BT+MAC+MRV+DEG,2.43
+BT+MAC+GA,2.63
+BT+MAC+MRV,2.9
+BT+MAC,5.3
+BT+FC,6.1
+BT,6.43

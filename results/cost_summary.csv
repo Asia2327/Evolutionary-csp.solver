@@ -1,0 +1,8 @@
+method,test_runs,time_per_instance_mean_sec,time_per_node_ms,train_runs,evaluations,train_time_mean_sec,train_time_sd_sec
+BT,15,0.4166,0.022,,,,
+BT+FC,15,0.1602,0.011,,,,
+BT+MAC,15,1.5276,0.17,,,,
+BT+MAC+MRV,15,0.209,0.119,,,,
+BT+MAC+MRV+DEG,15,0.0271,0.152,,,,
+BT+MAC+RS,150,0.031,0.209,10.0,128.0,118.0,6.2
+BT+MAC+GA,150,0.0333,0.219,10.0,128.0,27.1,5.6

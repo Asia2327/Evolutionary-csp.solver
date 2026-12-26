@@ -1,0 +1,12 @@
+method,label,runs,solve_rate_%,nodes_mean,nodes_ci95_low,nodes_ci95_high,checks_mean,time_mean_sec,train_fitness_mean,train_fitness_sd
+BT+MAC+GA,GA (full),150,100.0,152.1,126.1,181.6,56149.0,0.0333,61.58,3.83
+BT+MAC+GA-noNorm,"GA, no normalization",150,97.3,994.0,461.9,1619.5,299963.0,0.1773,204.35,300.72
+BT+MAC+GA-noDomain,GA without domain_size,150,66.0,8670.0,7270.1,10055.6,2338268.0,1.3625,608.65,227.12
+BT+MAC+GA-noDegree,GA without degree,150,100.0,218.2,175.8,265.1,81896.0,0.0483,65.47,0.11
+BT+MAC+GA-noNbr,GA without neighbor_domains,150,100.0,192.8,161.2,226.1,73308.0,0.0428,64.32,1.03
+BT+MAC+RS,Random search (same budget),150,100.0,148.0,121.3,178.4,50398.0,0.031,61.59,3.11
+BT+MAC+MRV,MRV (no learning),15,93.3,1762.5,127.7,4663.7,471804.0,0.209,,
+BT+MAC+MRV+DEG,MRV+Degree (no learning),15,100.0,178.7,89.8,307.1,51531.0,0.0271,,
+BT+FC,"FC, first-unassigned",15,33.3,14196.7,9743.7,17834.2,283263.0,0.1602,,
+BT+FC+MRV,FC + MRV,15,93.3,3066.3,362.2,6848.4,63824.0,0.0596,,
+BT+FC+GA,FC + GA weights,150,96.7,2371.8,1587.9,3240.5,38724.0,0.1924,,

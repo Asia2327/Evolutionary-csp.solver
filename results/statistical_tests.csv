@@ -1,0 +1,9 @@
+comparison,paired_by,n_pairs,median_A,median_B,A_better,B_better,ties,W,p_value,significant_0.05
+A=BT+MAC+GA vs B=BT+MAC+RS,instance x seed,150,100.0,100.0,32.0,51.0,67.0,4690.5,0.06515415431522419,False
+A=BT+MAC+GA vs B=BT+MAC+MRV,instance,15,100.0,88.0,6.0,5.0,4.0,47.0,0.4593949538821902,False
+A=BT+MAC+GA vs B=BT+MAC+MRV+DEG,instance,15,100.0,100.0,5.0,5.0,5.0,54.5,0.7537897118436848,False
+A=BT+MAC+RS vs B=BT+MAC+MRV,instance,15,106.9,88.0,7.0,4.0,4.0,38.0,0.21055424497062014,False
+A=BT+MAC+MRV vs B=BT+MAC,instance,15,88.0,3155.0,13.0,1.0,1.0,2.5,0.0010916281249421552,True
+A=BT+MAC vs B=BT+FC,instance,15,3155.0,20000.0,9.0,0.0,6.0,10.5,0.00463357171074198,True
+A=BT+FC vs B=BT,instance,15,20000.0,20000.0,5.0,0.0,10.0,27.5,0.05606557606774611,False
+Friedman (all methods),instance,15,,,,,,73.58060288335518,7.519860975649502e-14,True
